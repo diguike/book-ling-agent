@@ -120,6 +120,7 @@ graph LR
 - **操作系统**：macOS / Linux（Windows 请使用 WSL 2）
 - **LLM API Key**（任选其一）：
   - 火山引擎（豆包）— 免费额度够跑完全书
+  - [阿里云百炼](https://www.aliyun.com/benefit/ai/aistar?userCode=okjhlpr5) — OpenAI 兼容协议，改 baseURL 即可
   - Anthropic（Claude）
   - OpenAI
 

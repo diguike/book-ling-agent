@@ -299,7 +299,7 @@ $ ling --continue
 
 - **TypeScript 基础**——能看懂 `async/await`、`interface`、泛型就够。不需要精通，遇到新语法我会解释。
 - **Node.js 环境**——Node.js 20 以上，npm 或 pnpm 都行。
-- **一个 LLM API Key**——火山引擎（豆包）、Claude、OpenAI 任选一个。书里默认用豆包做演示，国内访问稳定，注册就送额度。三个都有最好，第 2 章会全部用到。
+- **一个 LLM API Key**——火山引擎（豆包）、Claude、OpenAI 任选一个。书里默认用豆包做演示，国内访问稳定，注册就送额度。三个都有最好，第 2 章会全部用到。（国内也可以用[阿里云百炼](https://www.aliyun.com/benefit/ai/aistar?userCode=okjhlpr5)，走 OpenAI 兼容协议，改 baseURL 就能接进来。）
 - **操作系统**——macOS 或 Linux。Windows 用户请使用 [WSL 2](https://learn.microsoft.com/zh-cn/windows/wsl/)，书中的 grep、bash 等工具直接调用系统命令，原生 Windows 不兼容。
 - **一个终端和编辑器**——VS Code 或任何你顺手的都行。
 
